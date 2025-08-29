@@ -1,0 +1,14 @@
+- Spec Document
+- RTL Design
+- SystemVerilog + UVM for verification
+    - Driver
+    - Monitor
+    - Scoreboard
+    - Coverage
+- Golden Reference Model
+- Define All Coverage/Tested Points
+- Write All Tests
+    - Assertions?
+- Icarus Verilog To Run (Free?)
+- Run on DE-10 To Make Sure DUT Works
+- Finish Documentation
